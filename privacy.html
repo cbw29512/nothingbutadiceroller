@@ -9,6 +9,18 @@
   <title>Privacy • Nothing But A Dice Roller</title>
   <link rel="stylesheet" href="/styles.css">
   <link rel="stylesheet" href="/docs.css">
+
+  <!-- Social preview tags -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nothing But A Dice Roller">
+  <meta property="og:title" content="Privacy • Nothing But A Dice Roller">
+  <meta property="og:description" content="Privacy information for Nothing But A Dice Roller, including browser storage, account data, cloud dice sets, Community publishing, export, deletion, and retention.">
+  <meta property="og:url" content="https://nothingbutattrpgdiceroller.netlify.app/privacy.html">
+  <meta property="og:image" content="https://nothingbutattrpgdiceroller.netlify.app/social-card.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Privacy • Nothing But A Dice Roller">
+  <meta name="twitter:description" content="Privacy information for Nothing But A Dice Roller, including browser storage, account data, cloud dice sets, Community publishing, export, deletion, and retention.">
+  <meta name="twitter:image" content="https://nothingbutattrpgdiceroller.netlify.app/social-card.png">
 </head>
 <body class="docs-page">
   <div class="docs-shell">
@@ -29,6 +41,8 @@
       <section class="docs-section"><span class="docs-kicker">SECURITY DESIGN</span><h2>Protections built into the current app</h2><p>Account writes require an authenticated session and trusted request origin. Cloud records are keyed by the authenticated account, stored with strong-consistency reads where appropriate, validated before use, and public dice-set reads re-check the authoritative owner record before exposure.</p><p>Uploaded cloud tray images must pass real PNG/JPEG/WebP pixel decoding and re-encoding before storage; metadata is stripped and unsafe or corrupt images fail closed. Account image storage is also bounded by per-image and aggregate limits.</p><p>The standard 3D runtime and required default DiceBox assets are pinned, hash-manifested, and served same-origin. The site also restricts executable/resource origins with Content Security Policy and restricts framing to itself and Netlify's review application.</p><p>No security design can guarantee that a hosted service will never experience an incident. Do not put private, sensitive, or identifying information into public dice-set names, face labels, or tray artwork.</p></section>
     </main>
     <footer class="docs-footer"><span>Nothing But A Dice Roller</span><span><a href="/how-to.html">How To</a> · <a href="/legal.html">Legal & SRD</a> · <a href="https://github.com/cbw29512/nothingbutadiceroller">Source</a></span></footer>
+<nav class="sister-tools" aria-label="More tabletop tools"><span>More tabletop tools:</span> <a href="https://lighttowertabletopguild.netlify.app/">Light Tower Tabletop Guild</a> · <a href="https://ironpit.netlify.app/">Iron Pit</a> · <a href="https://black-ink-bestiary.netlify.app/">Black-Ink Bestiary</a> · <a href="https://dungeoncourtroom.netlify.app/">Dungeon Courtroom</a> · <a href="https://taupe-paprenjak-959f62.netlify.app/">D&amp;D Character Sheet</a> · <a href="https://characterforgerdnd.netlify.app/">Character Forge</a> · <a href="https://dinnerdiceanddragons.netlify.app/">Dinner, Dice &amp; Dragons</a> · <a href="https://tomeforge-journal.netlify.app/">TomeForge Journal</a> · <a href="https://99centoneshot.netlify.app/">99 Cent One-Shots</a></nav>
+
   </div>
 </body>
 </html>
